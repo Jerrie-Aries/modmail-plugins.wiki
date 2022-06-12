@@ -37,7 +37,7 @@ Now all dependencies are installed and you are done setting up your Modmail on R
 
 BUT **do not run** it just yet. You still need to set up an UptimeRobot account if you want this plugin to automatically set up the monitor.
 
-Otherwise, if you want to use other service or you want to manually set up the monitor, you can skip to step **4. Run the bot**.
+Otherwise, if you want to use other service or you want to manually set up the monitor, you can skip to step **3. Run the bot**.
 
 
 ## 2. UptimeRobot
