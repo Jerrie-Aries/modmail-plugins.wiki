@@ -67,7 +67,7 @@ Run the bot (hit the `Run` button/symbol).
 ## 4. Install Keep Alive plugin
 After your bot is up and running, install the Keep Alive plugin with the following command:
 ```
-?plugin add Jerrie-Aries/modmail-plugins/keep_alive
+?plugin add Jerrie-Aries/modmail-plugins/keepalive
 ```
 
 This plugin will automatically create a monitor on UptimeRobot website using the API key you provided earlier.
