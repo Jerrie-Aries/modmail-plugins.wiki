@@ -10,7 +10,7 @@ A few things to check before you install this plugin:
 - Cannot be used with the [keepalive](https://github.com/Jerrie-Aries/modmail-plugins/tree/master/keepalive) plugin or any other
 form of `keepalive` that is used to receive HTTP request to ping your bot (if you are hosting on `Replit`). In fact this plugin itself is a `keepalive`, you can make a HEAD
 request (ping) to the web server it creates.
-- Your host must be able to run the web server and able to receive incoming HTTP requests. Tested on Heroku and Replit.
+- Your host must be able to run the web server and able to receive incoming HTTP requests.
 
 ## How to install
 Use command:
