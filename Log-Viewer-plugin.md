@@ -11,6 +11,7 @@ A few things to check before you install this plugin:
 form of `keepalive` that is used to receive HTTP request to ping your bot (if you are hosting on `Replit`). In fact this plugin itself is a `keepalive`, you can make a HEAD
 request (ping) to the web server it creates.
 - Your host must be able to run the web server and able to receive incoming HTTP requests.
+- **Heroku** currently is not compatible.
 
 ## How to install
 Use command:
