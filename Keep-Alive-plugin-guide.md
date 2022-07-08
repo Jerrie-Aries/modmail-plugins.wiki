@@ -1,3 +1,21 @@
+<div align="center">
+  <a href="https://github.com/Jerrie-Aries/">
+    <img src="https://img.shields.io/badge/Keep%20Alive-by%20Jerrie-black.svg?style=popout&logo=github&logoColor=white">
+  </a>
+<p align="center">
+  <a href="#">
+    <img src="https://img.shields.io/badge/dynamic/json?style=popout&color=blue&label=Version&prefix=v&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FJerrie-Aries%2Fmodmail-plugins%2Fdevelopment%2Fkeepalive%2Finfo.json" alt="Version: vX.X.X">
+  </a>
+  <a href="https://www.python.org/downloads/">
+    <img src="https://img.shields.io/badge/Made%20With-Python%203.8%20|%203.9-blue.svg?style=popout&logo=Python&logoColor=yellow" alt="Made with Python 3.8 | 3.9">
+  </a>
+  <a href="https://github.com/ambv/black">
+    <img src="https://img.shields.io/badge/Code%20Style-Black-black?style=popout">
+  </a>
+</p>
+</div>
+
+
 ## Intro
 Represents Keep Alive plugin, it keeps your bot up 24/7 (lies, there is still downtime) when hosting on Replit.
 This plugin is just for those who host their Modmail bot on [Replit](https://replit.com/~).
