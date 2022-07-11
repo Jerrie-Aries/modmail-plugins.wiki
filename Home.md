@@ -7,3 +7,6 @@
 
 ### Welcome to modmail-plugins wiki!
 
+**News:**
+- Supports for bot version lower than `4.0.0` will be dropped after the stable version of `4.0.0` (currently under development) is released.
+
