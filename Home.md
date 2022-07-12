@@ -10,3 +10,16 @@
 **News:**
 - Supports for bot version lower than `4.0.0` will be dropped after the stable version of `4.0.0` (currently under development) is released.
 
+**Breaking:**
+- On `development` branch, some plugins require `utils` plugin to work. They are:
+    - `embedmanager`
+    - `invites`
+    - `moderation`
+    - `rolemanager`
+- If you want to use one of those plugins, make sure to install `utils` plugin first. The command is:
+```py
+?plugin add Jerrie-Aries/modmail-plugins/utils@development
+```
+
+Thanks!
+
