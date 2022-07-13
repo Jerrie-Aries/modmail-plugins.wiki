@@ -16,10 +16,8 @@
     - `invites`
     - `moderation`
     - `rolemanager`
+    - `trivia`
 - If you want to use one of those plugins, make sure to install `utils` plugin first. The command is:
 ```py
 ?plugin add Jerrie-Aries/modmail-plugins/utils@development
 ```
-
-Thanks!
-
