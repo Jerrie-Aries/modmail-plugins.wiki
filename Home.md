@@ -8,10 +8,11 @@
 ### Welcome to modmail-plugins wiki!
 
 **News:**
-- Supports for bot version lower than `4.0.0` will be dropped after the stable version of `4.0.0` (currently under development) is released.
+- The `master` branch now only supports bot version `4.0.0` and higher.
+- Supports for bot version lower than `4.0.0` is now dropped. If you're using the bot version lower than `4.0.0`, specify the branch `@3.10.x` when installing the plugin.
 
 **Breaking:**
-- On `development` branch, some plugins require `utils` plugin to work. They are:
+- On `master` branch, some plugins require `utils` plugin to work. They are:
     - `embedmanager`
     - `invites`
     - `moderation`
@@ -19,5 +20,5 @@
     - `trivia`
 - If you want to use one of those plugins, make sure to install `utils` plugin first. The command is:
 ```py
-?plugin add Jerrie-Aries/modmail-plugins/utils@development
+?plugin add Jerrie-Aries/modmail-plugins/utils
 ```
