@@ -4,7 +4,7 @@
   </a>
 <p align="center">
   <a href="#">
-    <img src="https://img.shields.io/badge/dynamic/json?style=popout&color=blue&label=Version&prefix=v&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FJerrie-Aries%2Fmodmail-plugins%2Fdevelopment%2Flogviewer%2Finfo.json" alt="Version: vX.X.X">
+    <img src="https://img.shields.io/badge/dynamic/json?style=popout&color=blue&label=Version&prefix=v&query=%24.version&url=https%3A%2F%2Fraw.githubusercontent.com%2FJerrie-Aries%2Fmodmail-plugins%2Fmaster%2Flogviewer%2Finfo.json" alt="Version: vX.X.X">
   </a>
   <a href="https://www.python.org/downloads/">
     <img src="https://img.shields.io/badge/Made%20With-Python%203.8%20|%203.9-blue.svg?style=popout&logo=Python&logoColor=yellow" alt="Made with Python 3.8 | 3.9">
