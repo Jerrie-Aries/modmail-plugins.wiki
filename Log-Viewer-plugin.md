@@ -24,7 +24,7 @@ must go to original developers.
 
 ## Compatibility
 A few things to check before you install this plugin:
-- Only works on the `development` branch of the bot (i.e. `v4.0` and higher).
+- Bot version `4.0.0` or higher.
 - Cannot be used with the [keepalive](https://github.com/Jerrie-Aries/modmail-plugins/tree/master/keepalive) plugin or any other
 form of `keepalive` that is used to receive HTTP request to ping your bot (if you are hosting on `Replit`). In fact this plugin itself is a `keepalive`, you can make a HEAD
 request (ping) to the web server it creates.
@@ -36,7 +36,7 @@ request (ping) to the web server it creates.
 ## How to install
 Use command:
 ```
-?plugin install Jerrie-Aries/modmail-plugins/logviewer@development
+?plugin install Jerrie-Aries/modmail-plugins/logviewer
 ```
 
 By default this plugin would start the web server on startup.
