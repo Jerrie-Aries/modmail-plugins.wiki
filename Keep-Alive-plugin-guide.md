@@ -25,33 +25,7 @@ No additional dependencies required to install this plugin.
 ## 1. Hosting on Replit
 It is assumed that you already have a Replit account and know how to set and configure the Modmail bot on Replit. If you are, you can proceed to step **2. UptimeRobot** and **4. Install Keep Alive plugin**.
 
-However just in case if you don't know how to set it up and want to save the trouble for later, you can just fork my [Modmail](https://replit.com/@JerrieAries/Modmail) Repl (recommended) as it's already pre-configured with `git` local repository, virtual environment settings for `pipenv`, etc.
-
-- Open this [link](https://replit.com/@JerrieAries/Modmail), and click the `Fork` button.
-- After forking it, optionally if you want to update or sync the files to latest version, run the following command in `Shell`:
-```
-git fetch --all
-```
-and
-```
-git pull origin master
-```
-- Set the environment config variables in the `Secret` tab (`TOKEN`, `CONNECTION_URI`, `LOG_URL`, `GUILD_ID`, `OWNERS`, etc). If you do not know how to obtain those, please read the installation [wiki](https://github.com/kyb3r/modmail/wiki/Installation) first.
-See picture of how to go to project `Secrets`, on mobile:
-![secrets_mobile](https://user-images.githubusercontent.com/70805800/173236249-b4ec2106-f4ac-4828-96cf-1a4edb040c46.jpg)
-on desktop:
-![secrets_desktop](https://user-images.githubusercontent.com/70805800/173236259-43bef5b5-a263-4fd9-813c-638e1ee13469.jpg)
-
-- **Important:** Add the `DISABLE_AUTOUPDATES` environment variable and set it to `True` in the `Secrets`. This is due to Modmail's autoupdate feature is not supported on Replit.
-- Run the following command in the `Shell` command line to install dependencies:
-```
-pipenv install
-```
-*Do not use `Console` to run that command because by default Repl would try to run the project if it detects any changes in the files (I have no idea how to disable it). That would interrupt the installation process.*
-
-Wait until it's finished...
-
-Now all dependencies are installed and you are done setting up your Modmail on Replit.
+However just in case if you don't know how to set it up, read this [Hosting on Replit](https://github.com/Jerrie-Aries/modmail/wiki/Hosting-on-Replit) wiki to fork my Repl and set it up.
 
 BUT **do not run** it just yet. You still need to set up an UptimeRobot account if you want this plugin to automatically set up the monitor.
 
@@ -71,15 +45,6 @@ Then follow these steps:
 
 
 ## 3. Run the bot
-Copy this script:
-```haskell
-#!/bin/sh
-
-pipenv run python3 bot.py
-```
-and paste (replace the scripts) in `modmail.sh` file.
-*Basically it's just removing the `#` in front of the `pipenv ...` command as I had to comment it out to make sure Repl does not run the project before everything is set.*
-
 Run the bot (hit the `Run` button/symbol).
 
 ## 4. Install Keep Alive plugin
