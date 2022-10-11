@@ -9,7 +9,7 @@
 
 **News:**
 - The `master` branch now only supports bot version `4.0.0` and higher.
-- Supports for bot version lower than `4.0.0` is now dropped. If you're using the bot version lower than `4.0.0`, specify the branch `@3.10.x` when installing the plugin.
+- Supports for bot version lower than `4.0.0` is now dropped. If you're using the bot version lower than `4.0.0`, specify the branch `@v3.10` when installing the plugin.
 
 **Breaking:**
 - On `master` branch, some plugins require `utils` plugin to work. They are:
