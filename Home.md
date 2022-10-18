@@ -8,11 +8,10 @@
 ### Welcome to modmail-plugins wiki!
 
 **News:**
-- The `master` branch now only supports bot version `4.0.0` and higher.
-- Supports for bot version lower than `4.0.0` is now dropped. If you're using the bot version lower than `4.0.0`, specify the branch `@v3.10` when installing the plugin.
+- Plugins in this repository are only compatible with bot version `4.0.0` and higher.
 
 **Breaking:**
-- On `master` branch, some plugins require `utils` plugin to work. They are:
+- The following plugins require `utils` plugin to work:
     - `embedmanager`
     - `invites`
     - `moderation`
