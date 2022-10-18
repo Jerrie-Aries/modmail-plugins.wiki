@@ -10,6 +10,9 @@
 **News:**
 - Plugins in this repository are only compatible with bot version `4.0.0` and higher.
 
+**Milestone:**
+- Implement and utilize the [new select menu components](https://github.com/Jerrie-Aries/modmail-plugins/milestone/1).
+
 **Breaking:**
 - The following plugins require `utils` plugin to work:
     - `embedmanager`
