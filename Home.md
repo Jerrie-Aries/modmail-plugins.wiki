@@ -12,6 +12,7 @@
 
 **Milestone:**
 - Implement and utilize the [new select menu components](https://github.com/Jerrie-Aries/modmail-plugins/milestone/1).
+- Extend [Moderation](https://github.com/Jerrie-Aries/modmail-plugins/milestone/2) plugin.
 
 **Breaking:**
 - The following plugins require `utils` plugin to work:
