@@ -17,9 +17,9 @@
 
 
 ## Intro
-Represents Log Viewer plugin, with this plugin you no longer need to host your logviewer separately.
+Represents Logviewer plugin, with this plugin you no longer need to host your logviewer separately.
 
-This plugin is a modified version of kyb3r's [logviewer](https://github.com/kyb3r/logviewer). Any credits
+This plugin is a modified version of kyb3r's [logviewer](https://github.com/modmail-dev/logviewer). Any credits
 must go to original developers.
 
 ## Compatibility
@@ -31,7 +31,7 @@ request (ping) to the web server it creates.
 - Your host must be able to run the web server and able to receive incoming HTTP requests.
 - **Heroku** currently is not compatible.
 
-(*Tested on Replit and Railway*)
+(*Tested on Koyeb, Replit and Railway*)
 
 ## How to install
 Use command:
